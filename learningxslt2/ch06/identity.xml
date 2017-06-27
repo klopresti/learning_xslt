@@ -1,0 +1,5 @@
+<?xml-stylesheet href="identity.xsl" type="text/xsl"?>
+
+<!-- EU state: Belgium -->
+
+<state member="true" xmlns="urn:wyeast-net:eu">Belgium</state>

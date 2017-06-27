@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<!--
+ names of persons acknowledged as current and past members
+ of the W3C XML Working Group at the time of the publication
+ of the first edition of the XML specification on 1998-02-10
+-->
+
+<names>
+ <name>
+  <family>Angerstein</family>
+  <given>Paula</given>
+ </name>
+ <name title="chair">
+  <family>Bosak</family>
+  <given>Jon</given>
+ </name>
+ <name title="editor">
+  <family>Bray</family>
+  <given>Tim</given>
+ </name>
+ <name title="technical lead">
+  <family>Clark</family>
+  <given>James</given>
+ </name>
+ <name>
+  <family>Connolly</family>
+  <given>Dan</given>
+ </name>
+ <name>
+  <family>DeRose</family>
+  <given>Steve</given>
+ </name>
+ <name>
+  <family>Hollander</family>
+  <given>Dave</given>
+ </name>
+ <name>
+  <family>Kimber</family>
+  <given>Eliot</given>
+ </name>
+ <name>
+  <family>Magliery</family>
+  <given>Tom</given>
+ </name>
+ <name>
+  <family>Maler</family>
+  <given>Eve</given>
+ </name>
+ <name>
+  <family>Maloney</family>
+  <given>Murray</given>
+ </name>
+ <name>
+  <family>Murata</family>
+  <given>Makoto</given>
+ </name>
+ <name>
+  <family>Nava</family>
+  <given>Joel</given>
+ </name>
+ <name>
+  <family>O'Connell</family>
+  <given>Conleth</given>
+ </name>
+ <name title="editor">
+  <family>Paoli</family>
+  <given>Jean</given>
+ </name>
+ <name>
+  <family>Sharpe</family>
+  <given>Peter</given>
+ </name>
+ <name title="editor">
+  <family>Sperberg-McQueen</family>
+  <given>C. M.</given>
+ </name>
+ <name>
+  <family>Tigue</family>
+  <given>John</given>
+ </name>
+</names>

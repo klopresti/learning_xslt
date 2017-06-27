@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+
+<capitals>
+ <capital usstate="Arizona">Phoenix</capital>
+ <capital usstate="California">Sacramento</capital>
+ <capital usstate="Idaho">Boise</capital>
+ <capital usstate="Montana">Helena</capital>
+ <capital usstate="Nevada">Carson City</capital>
+ <capital usstate="Oregon">Salem</capital>
+ <capital usstate="Washington">Olympia</capital>
+ <capital usstate="Utah">Salt Lake City</capital>
+</capitals>

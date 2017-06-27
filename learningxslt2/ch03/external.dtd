@@ -1,0 +1,3 @@
+<!ELEMENT name (last, first)>
+<!ELEMENT last (#PCDATA)>
+<!ELEMENT first (#PCDATA)>

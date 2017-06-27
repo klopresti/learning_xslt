@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE greeting SYSTEM "welcome.dtd">
+<greeting>
+ <welcome xml:lang="en" id="N003EBD80.004836F4">Welcome</welcome>
+ <welcome xml:lang="fr" id="N003EBD80.00483720">Bienvenue</welcome>
+ <welcome xml:lang="es" id="N003EBD80.0048374C">Bienvenido</welcome>
+ <welcome xml:lang="de" id="N003EBD80.00483778">Willkommen</welcome>
+</greeting>

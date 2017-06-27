@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE name SYSTEM "both.dtd" [
+<!ELEMENT last (#PCDATA)>
+]>
+
+<name>
+ <last>Churchill</last>
+ <first>Winston</first>
+</name>

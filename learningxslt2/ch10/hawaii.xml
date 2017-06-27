@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="mode.xsl" type="text/xsl"?>
+
+<us>
+ <state name="Hawaii">
+  <county name="Hawaii">
+   <city class="largest">Hilo</city>
+  </county>
+  <county name="Honolulu">
+   <city class="largest">Honolulu</city>
+  </county>
+  <county name="Kauai">
+   <city class="largest">Kapaa</city>
+  </county>
+  <county name="Maui">
+   <city class="largest">Kahului</city>
+  </county>
+ </state>
+</us>

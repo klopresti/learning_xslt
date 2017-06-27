@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="final.css" type="text/css"?>
+
+<!-- final.xml as processed with final.xsl -->
+<doc>
+<heading>Final Summary</heading>
+<paragraph>Following is a summary of how you can build documents with XSLT:</paragraph>
+<paragraph>You can add text either literally or with the <code>text</code> element.</paragraph>
+<paragraph>You can use literal result elements in stylesheets.</paragraph>
+<paragraph>You can use <code>element</code> elements in stylesheets.</paragraph>
+<!-- you can add a line break & some spaces with the text element -->
+
+   <paragraph noteworthy="true">You can add attributes to elements with the <code>attribute</code> element.</paragraph>
+<paragraph noteworthy="true" priority="medium">You can even add sets of attributes to elements with the <code>attribute-set</code> top-level element.</paragraph>
+<paragraph>You can add comments with the <code>comment</code> element.</paragraph>
+<paragraph>And last but not least:You can add processing instructions to a document with the <code>processing-instruction</code> element.</paragraph>
+</doc>

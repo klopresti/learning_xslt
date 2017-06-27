@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="pretty.xsl" type="text/xsl"?>
+
+<europe>
+  <state>Belgium</state>
+  <state>Germany</state>
+  <state>Finland</state>
+  <state>Greece</state>
+  <state>Ireland</state>
+  <state>Luxembourg</state>
+  <state>Portugal</state>
+  <state>Spain</state>
+  <state>Andorra</state>
+  <state>Belarus</state>
+  <state>Monaco</state>
+  <state>Sweden</state>
+  <state>United Kingdom</state>
+  <state>Austria</state>
+  <state>Malta</state>
+  <state>Vatican City</state>
+  <state>Bulgaria</state>
+  <state>Bosnia-Herzegovina</state>
+  <state>Cyprus</state>
+  <state>France</state>
+  <state>Estonia</state>
+  <state>Italy</state>
+  <state>Hungary</state>
+  <state>Latvia</state>
+  <state>Ukraine</state>
+  <state>Lithuania</state>
+  <state>Moldova</state>
+  <state>Denmark</state>
+  <state>Poland</state>
+  <state>Romania</state>
+  <state>Slovenia</state>
+  <state>The Netherlands</state>
+  <state>Turkey</state>
+  <state>Albania</state>
+  <state>Serbia and Montenegro</state>
+  <state>Croatia</state>
+  <state>Slovakia</state>
+  <state>Iceland</state>
+  <state>Czech Republic</state>
+  <state>Liechtenstein</state>
+  <state>Macedonia, Former Yugoslav Republic of</state>
+  <state>Norway</state>
+  <state>Russia</state>
+  <state>San Marino</state>
+  <state>Switzerland</state>
+</europe>

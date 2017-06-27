@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+
+<python version="2.3">
+ <escape purpose="bell">\a</escape>
+ <escape purpose="backspace">\b</escape>
+ <escape purpose="formfeed">\f</escape>
+ <escape purpose="newline">\n</escape>
+ <escape purpose="carriage return">\r</escape>
+ <escape purpose="horizontal tab">\t</escape>
+ <escape purpose="vertical tab">\v</escape>
+</python>

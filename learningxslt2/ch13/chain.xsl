@@ -1,0 +1,13 @@
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+<xsl:output method="text"/>
+<xsl:include href="state.xsl"/>
+
+<xsl:template match="PopulationChange">
+ <xsl:text>Population Change: July 1, 2001 to July 1, 2002</xsl:text>
+ <xsl:call-template name="n1"/>
+ <xsl:text>Source: US Census Bureau</xsl:text>
+ <xsl:call-template name="n2"/>
+ <xsl:apply-templates select="State"/>
+</xsl:template>
+
+</xsl:stylesheet>

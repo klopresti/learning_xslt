@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<volume name="Old Testament">
+ <book name="Jonah">
+  <chapter location="jonah1.xml"/>
+  <chapter location="jonah2.xml"/>
+  <chapter location="jonah3.xml"/>
+  <chapter location="jonah4.xml"/>
+ </book>
+</volume>

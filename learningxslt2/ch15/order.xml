@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<order id="TDI-983857">
+ <store>Prineville</store>
+ <product>feed-grade whole oats</product>
+ <package>sack</package>
+ <weight std="lbs.">50</weight>
+ <quantity>23</quantity>
+ <price cur="USD">
+  <high>5.99</high>
+  <regular>4.99</regular>
+  <discount>3.99</discount>
+ </price>
+ <ship>the back of Tom's pickup</ship>
+</order>

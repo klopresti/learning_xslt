@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!--Relax NG schema for provinces.xml-->
+<rng:element name="provinces" xmlns:rng="http://relaxng.org/ns/structure/1.0"
+ datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes">
+ <rng:oneOrMore>
+  <rng:element name="province">
+   <rng:attribute name="id">
+    <rng:data type="ID"/>
+   </rng:attribute>
+   <rng:element name="name">
+    <rng:text/>
+   </rng:element>
+   <rng:element name="abbreviation">
+    <rng:text/>
+   </rng:element>
+  </rng:element>
+ </rng:oneOrMore>
+</rng:element>

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+
+<trip>
+ <distance>
+  <location>Tucson</location>
+  <destination>Flagstaff</destination>
+  <miles>253</miles>
+ </distance>
+ <distance>
+  <location>Portland</location>
+  <destination>Medford</destination>
+  <miles>272</miles>
+ </distance>
+ <distance>
+  <location>Denver</location>
+  <destination>Colorado Springs</destination>
+  <miles>67</miles>
+ </distance>
+</trip>

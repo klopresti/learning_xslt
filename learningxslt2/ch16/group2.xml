@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+
+<list>
+ <description>XPath 2.0 Context Functions</description>
+ <date>2003-08-26</date>
+ <function type="new">context-item()</function>
+ <function type="new">current-date()</function>
+ <function type="new">current-dateTime()</function>
+ <function type="new">current-time()</function>
+ <function type="new">default-collation()</function>
+ <function type="new">implicit-timezone()</function>
+ <function type="legacy">last()</function>
+ <function type="legacy">position()</function>
+</list>

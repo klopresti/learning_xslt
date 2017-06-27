@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<un>
+ <state cc="af">
+  <name>Afghanistan</name>
+  <admitted>19 Nov. 1946</admitted>
+ </state>
+ <state cc="al">
+  <name>Albania</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="dz">
+  <name>Algeria</name>
+  <admitted>8 Oct. 1962</admitted>
+ </state>
+ <state cc="ad">
+  <name>Andorra</name>
+  <admitted>28 July 1993</admitted>
+ </state>
+ <state cc="ao">
+  <name>Angola</name>
+  <admitted>1 Dec. 1976</admitted>
+ </state>
+ <state cc="ag">
+  <name>Antigua and Barbuda</name>
+  <admitted>11 Nov. 1981</admitted>
+ </state>
+ <state cc="ar">
+  <name>Argentina</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="am">
+  <name>Armenia</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="au">
+  <name>Australia</name>
+  <admitted>1 Nov. 1945</admitted>
+ </state>
+ <state cc="at">
+  <name>Austria</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="az">
+  <name>Azerbaijan</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="bs">
+  <name>Bahamas</name>
+  <admitted>18 Sep. 1973</admitted>
+ </state>
+ <state cc="bh">
+  <name>Bahrain</name>
+  <admitted>21 Sep. 1971</admitted>
+ </state>
+ <state cc="bd">
+  <name>Bangladesh</name>
+  <admitted>17 Sep. 1974</admitted>
+ </state>
+ <state cc="bb">
+  <name>Barbados</name>
+  <admitted>9 Dec. 1966</admitted>
+ </state>
+ <state cc="by">
+  <name>Belarus</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="be">
+  <name>Belgium</name>
+  <admitted>27 Dec. 1945</admitted>
+ </state>
+ <state cc="bz">
+  <name>Belize</name>
+  <admitted>25 Sep. 1981</admitted>
+ </state>
+ <state cc="bj">
+  <name>Benin</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="bt">
+  <name>Bhutan</name>
+  <admitted>21 Sep. 1971</admitted>
+ </state>
+ <state cc="bo">
+  <name>Bolivia</name>
+  <admitted>14 Nov. 1945</admitted>
+ </state>
+ <state cc="ba">
+  <name>Bosnia and Herzegovina</name>
+  <admitted>22 May 1992</admitted>
+ </state>
+ <state cc="bw">
+  <name>Botswana</name>
+  <admitted>17 Oct. 1966</admitted>
+ </state>
+ <state cc="br">
+  <name>Brazil</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="bn">
+  <name>Brunei Darussalam</name>
+  <admitted>21 Sep. 1984</admitted>
+ </state>
+ <state cc="bg">
+  <name>Bulgaria</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="bf">
+  <name>Burkina Faso</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="bi">
+  <name>Burundi</name>
+  <admitted>18 Sep. 1962</admitted>
+ </state>
+ <state cc="kh">
+  <name>Cambodia</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="cm">
+  <name>Cameroon</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="ca">
+  <name>Canada</name>
+  <admitted>9 Nov. 1945</admitted>
+ </state>
+ <state cc="cv">
+  <name>Cape Verde</name>
+  <admitted>16 Sep. 1975</admitted>
+ </state>
+ <state cc="cf">
+  <name>Central African Republic</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="td">
+  <name>Chad</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="cl">
+  <name>Chile</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="cn">
+  <name>China</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="co">
+  <name>Colombia</name>
+  <admitted>5 Nov. 1945</admitted>
+ </state>
+ <state cc="km">
+  <name>Comoros</name>
+  <admitted>12 Nov. 1975</admitted>
+ </state>
+ <state cc="cg">
+  <name>Congo</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="cr">
+  <name>Costa Rica</name>
+  <admitted>2 Nov. 1945</admitted>
+ </state>
+ <state cc="ci">
+  <name>Cote d'Ivoire</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="hr">
+  <name>Croatia</name>
+  <admitted>22 May 1992</admitted>
+ </state>
+ <state cc="cu">
+  <name>Cuba</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="cy">
+  <name>Cyprus</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="cz">
+  <name>Czech Republic</name>
+  <admitted>19 Jan. 1993</admitted>
+ </state>
+ <state cc="kp">
+  <name>Democratic People's Republic of Korea</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="cd">
+  <name>Democratic Republic of the Congo</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="dk">
+  <name>Denmark</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="dj">
+  <name>Djibouti</name>
+  <admitted>20 Sep. 1977</admitted>
+ </state>
+ <state cc="dm">
+  <name>Dominica</name>
+  <admitted>18 Dec. 1978</admitted>
+ </state>
+ <state cc="do">
+  <name>Dominican Republic</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="ec">
+  <name>Ecuador</name>
+  <admitted>21 Dec. 1945</admitted>
+ </state>
+ <state cc="eg">
+  <name>Egypt</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="sv">
+  <name>El Salvador</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="gq">
+  <name>Equatorial Guinea</name>
+  <admitted>12 Nov. 1968</admitted>
+ </state>
+ <state cc="er">
+  <name>Eritrea</name>
+  <admitted>28 May 1993</admitted>
+ </state>
+ <state cc="ee">
+  <name>Estonia</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="et">
+  <name>Ethiopia</name>
+  <admitted>13 Nov. 1945</admitted>
+ </state>
+ <state cc="fj">
+  <name>Fiji</name>
+  <admitted>13 Oct. 1970</admitted>
+ </state>
+ <state cc="fi">
+  <name>Finland</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="fr">
+  <name>France</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="ga">
+  <name>Gabon</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="gm">
+  <name>Gambia</name>
+  <admitted>21 Sep. 1965</admitted>
+ </state>
+ <state cc="ge">
+  <name>Georgia</name>
+  <admitted>31 July 1992</admitted>
+ </state>
+ <state cc="de">
+  <name>Germany</name>
+  <admitted>18 Sep. 1973</admitted>
+ </state>
+ <state cc="gh">
+  <name>Ghana</name>
+  <admitted>8 Mar. 1957</admitted>
+ </state>
+ <state cc="gr">
+  <name>Greece</name>
+  <admitted>25 Oct. 1945</admitted>
+ </state>
+ <state cc="gd">
+  <name>Grenada</name>
+  <admitted>17 Sep. 1974</admitted>
+ </state>
+ <state cc="gt">
+  <name>Guatemala</name>
+  <admitted>21 Nov. 1945</admitted>
+ </state>
+ <state cc="gn">
+  <name>Guinea</name>
+  <admitted>12 Dec. 1958</admitted>
+ </state>
+ <state cc="gw">
+  <name>Guinea-Bissau</name>
+  <admitted>17 Sep. 1974</admitted>
+ </state>
+ <state cc="gy">
+  <name>Guyana</name>
+  <admitted>20 Sep. 1966</admitted>
+ </state>
+ <state cc="ht">
+  <name>Haiti</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="hn">
+  <name>Honduras</name>
+  <admitted>17 Dec. 1945</admitted>
+ </state>
+ <state cc="hu">
+  <name>Hungary</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="is">
+  <name>Iceland</name>
+  <admitted>19 Nov. 1946</admitted>
+ </state>
+ <state cc="in">
+  <name>India</name>
+  <admitted>30 Oct. 1945</admitted>
+ </state>
+ <state cc="cc">
+  <name>Indonesia</name>
+  <admitted>28 Sep. 1950</admitted>
+ </state>
+ <state cc="ir">
+  <name>Iran, Islamic Republic of</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="iq">
+  <name>Iraq</name>
+  <admitted>21 Dec. 1945</admitted>
+ </state>
+ <state cc="ie">
+  <name>Ireland</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="il">
+  <name>Israel</name>
+  <admitted>11 May 1949</admitted>
+ </state>
+ <state cc="it">
+  <name>Italy</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="jm">
+  <name>Jamaica</name>
+  <admitted>18 Sep. 1962</admitted>
+ </state>
+ <state cc="jp">
+  <name>Japan</name>
+  <admitted>18 Dec. 1956</admitted>
+ </state>
+ <state cc="jo">
+  <name>Jordan</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="kz">
+  <name>Kazakhstan</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="ke">
+  <name>Kenya</name>
+  <admitted>16 Dec. 1963</admitted>
+ </state>
+ <state cc="ki">
+  <name>Kiribati</name>
+  <admitted>14 Sep. 1999</admitted>
+ </state>
+ <state cc="kw">
+  <name>Kuwait</name>
+  <admitted>14 May 1963</admitted>
+ </state>
+ <state cc="kg">
+  <name>Kyrgyzstan</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="la">
+  <name>Lao People's Democratic Republic</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="lv">
+  <name>Latvia</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="lb">
+  <name>Lebanon</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="ls">
+  <name>Lesotho</name>
+  <admitted>17 Oct. 1966</admitted>
+ </state>
+ <state cc="lr">
+  <name>Liberia</name>
+  <admitted>2 Nov. 1945</admitted>
+ </state>
+ <state cc="ly">
+  <name>Libyan Arab Jamahiriya</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="li">
+  <name>Liechtenstein</name>
+  <admitted>18 Sep. 1990</admitted>
+ </state>
+ <state cc="lt">
+  <name>Lithuania</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="lu">
+  <name>Luxembourg</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="mg">
+  <name>Madagascar</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="mw">
+  <name>Malawi</name>
+  <admitted>1 Dec. 1964</admitted>
+ </state>
+ <state cc="my">
+  <name>Malaysia</name>
+  <admitted>17 Sep. 1957</admitted>
+ </state>
+ <state cc="mv">
+  <name>Maldives</name>
+  <admitted>21 Sep. 1965</admitted>
+ </state>
+ <state cc="ml">
+  <name>Mali</name>
+  <admitted>28 Sep. 1960</admitted>
+ </state>
+ <state cc="mt">
+  <name>Malta</name>
+  <admitted>1 Dec. 1964</admitted>
+ </state>
+ <state cc="mh">
+  <name>Marshall Islands</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="mr">
+  <name>Mauritania</name>
+  <admitted>27 Oct. 1961</admitted>
+ </state>
+ <state cc="mu">
+  <name>Mauritius</name>
+  <admitted>24 Apr. 1968</admitted>
+ </state>
+ <state cc="mx">
+  <name>Mexico</name>
+  <admitted>7 Nov. 1945</admitted>
+ </state>
+ <state cc="fm">
+  <name>Micronesia, Federated States of</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="mc">
+  <name>Monaco</name>
+  <admitted>28 May 1993</admitted>
+ </state>
+ <state cc="mn">
+  <name>Mongolia</name>
+  <admitted>27 Oct. 1961</admitted>
+ </state>
+ <state cc="ma">
+  <name>Morocco</name>
+  <admitted>12 Nov. 1956</admitted>
+ </state>
+ <state cc="mz">
+  <name>Mozambique</name>
+  <admitted>16 Sep. 1975</admitted>
+ </state>
+ <state cc="mm">
+  <name>Myanmar</name>
+  <admitted>19 Apr. 1948</admitted>
+ </state>
+ <state cc="na">
+  <name>Namibia</name>
+  <admitted>23 Apr. 1990</admitted>
+ </state>
+ <state cc="nr">
+  <name>Nauru</name>
+  <admitted>14 Sep. 1999</admitted>
+ </state>
+ <state cc="np">
+  <name>Nepal</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="nl">
+  <name>Netherlands</name>
+  <admitted>10 Dec. 1945</admitted>
+ </state>
+ <state cc="nz">
+  <name>New Zealand</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="ni">
+  <name>Nicaragua</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="ne">
+  <name>Niger</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="ng">
+  <name>Nigeria</name>
+  <admitted>7 Oct. 1960</admitted>
+ </state>
+ <state cc="no">
+  <name>Norway</name>
+  <admitted>27 Nov. 1945</admitted>
+ </state>
+ <state cc="om">
+  <name>Oman</name>
+  <admitted>7 Oct. 1971</admitted>
+ </state>
+ <state cc="pk">
+  <name>Pakistan</name>
+  <admitted>30 Sep. 1947</admitted>
+ </state>
+ <state cc="pw">
+  <name>Palau</name>
+  <admitted>15 Dec. 1994</admitted>
+ </state>
+ <state cc="pa">
+  <name>Panama</name>
+  <admitted>13 Nov. 1945</admitted>
+ </state>
+ <state cc="pg">
+  <name>Papua New Guinea</name>
+  <admitted>10 Oct. 1975</admitted>
+ </state>
+ <state cc="py">
+  <name>Paraguay</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="pe">
+  <name>Peru</name>
+  <admitted>31 Oct. 1945</admitted>
+ </state>
+ <state cc="ph">
+  <name>Philippines</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="pl">
+  <name>Poland</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="pt">
+  <name>Portugal</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="qa">
+  <name>Qatar</name>
+  <admitted>21 Sep. 1971</admitted>
+ </state>
+ <state cc="kr">
+  <name>Republic of Korea</name>
+  <admitted>17 Sep. 1991</admitted>
+ </state>
+ <state cc="md">
+  <name>Republic of Moldova</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="ro">
+  <name>Romania</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="ru">
+  <name>Russian Federation</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="rw">
+  <name>Rwanda</name>
+  <admitted>18 Sep. 1962</admitted>
+ </state>
+ <state cc="kn">
+  <name>Saint Kitts and Nevis</name>
+  <admitted>23 Sep. 1983</admitted>
+ </state>
+ <state cc="lc">
+  <name>Saint Lucia</name>
+  <admitted>18 Sep. 1979</admitted>
+ </state>
+ <state cc="vc">
+  <name>Saint Vincent and the Grenadines</name>
+  <admitted>16 Sep. 1980</admitted>
+ </state>
+ <state cc="ws">
+  <name>Samoa</name>
+  <admitted>15 Dec. 1976</admitted>
+ </state>
+ <state cc="sm">
+  <name>San Marino</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="st">
+  <name>Sao Tome and Principe</name>
+  <admitted>16 Sep. 1975</admitted>
+ </state>
+ <state cc="sa">
+  <name>Saudi Arabia</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="sn">
+  <name>Senegal</name>
+  <admitted>28 Sep. 1960</admitted>
+ </state>
+ <state cc="sc">
+  <name>Seychelles</name>
+  <admitted>21 Sep. 1976</admitted>
+ </state>
+ <state cc="sl">
+  <name>Sierra Leone</name>
+  <admitted>27 Sep. 1961</admitted>
+ </state>
+ <state cc="sg">
+  <name>Singapore</name>
+  <admitted>21 Sep. 1965</admitted>
+ </state>
+ <state cc="sk">
+  <name>Slovakia</name>
+  <admitted>19 Jan. 1993</admitted>
+ </state>
+ <state cc="si">
+  <name>Slovenia</name>
+  <admitted>22 May 1992</admitted>
+ </state>
+ <state cc="sb">
+  <name>Solomon Islands</name>
+  <admitted>19 Sep. 1978</admitted>
+ </state>
+ <state cc="so">
+  <name>Somalia</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="za">
+  <name>South Africa</name>
+  <admitted>7 Nov. 1945</admitted>
+ </state>
+ <state cc="es">
+  <name>Spain</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="lk">
+  <name>Sri Lanka</name>
+  <admitted>14 Dec. 1955</admitted>
+ </state>
+ <state cc="sd">
+  <name>Sudan</name>
+  <admitted>12 Nov. 1956</admitted>
+ </state>
+ <state cc="sr">
+  <name>Suriname</name>
+  <admitted>4 Dec. 1975</admitted>
+ </state>
+ <state cc="sz">
+  <name>Swaziland</name>
+  <admitted>24 Sep. 1968</admitted>
+ </state>
+ <state cc="se">
+  <name>Sweden</name>
+  <admitted>19 Nov. 1946</admitted>
+ </state>
+ <state cc="ch">
+  <name>Switzerland</name>
+  <admitted>10 Sep. 2002</admitted>
+ </state>
+ <state cc="sy">
+  <name>Syrian Arab Republic</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="tj">
+  <name>Tajikistan</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="th">
+  <name>Thailand</name>
+  <admitted>16 Dec. 1946</admitted>
+ </state>
+ <state cc="tp">
+  <name>Timor-Leste</name>
+  <admitted>27 Sep. 2002</admitted>
+ </state>
+ <state cc="tg">
+  <name>Togo</name>
+  <admitted>20 Sep. 1960</admitted>
+ </state>
+ <state cc="to">
+  <name>Tonga</name>
+  <admitted>14 Sep. 1999</admitted>
+ </state>
+ <state cc="tt">
+  <name>Trinccad and Tobago</name>
+  <admitted>18 Sep. 1962</admitted>
+ </state>
+ <state cc="tn">
+  <name>Tunisia</name>
+  <admitted>12 Nov. 1956</admitted>
+ </state>
+ <state cc="tr">
+  <name>Turkey</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="tm">
+  <name>Turkmenistan</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="tv">
+  <name>Tuvalu</name>
+  <admitted>5 Sep. 2000</admitted>
+ </state>
+ <state cc="ug">
+  <name>Uganda</name>
+  <admitted>25 Oct. 1962</admitted>
+ </state>
+ <state cc="ua">
+  <name>Ukraine</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="ae">
+  <name>United Arab Emirates</name>
+  <admitted>9 Dec. 1971</admitted>
+ </state>
+ <state cc="uk">
+  <name>United Kingdom of Great Britain and Northern Ireland</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="tz">
+  <name>United Republic of Tanzania</name>
+  <admitted>14 Dec. 1961</admitted>
+ </state>
+ <state cc="us">
+  <name>United States of America</name>
+  <admitted>24 Oct. 1945</admitted>
+ </state>
+ <state cc="uy">
+  <name>Uruguay</name>
+  <admitted>18 Dec. 1945</admitted>
+ </state>
+ <state cc="uz">
+  <name>Uzbekistan</name>
+  <admitted>2 Mar. 1992</admitted>
+ </state>
+ <state cc="vu">
+  <name>Vanuatu</name>
+  <admitted>15 Sep. 1981</admitted>
+ </state>
+ <state cc="ve">
+  <name>Venezuela</name>
+  <admitted>15 Nov. 1945</admitted>
+ </state>
+ <state cc="vn">
+  <name>Viet Nam</name>
+  <admitted>20 Sep. 1977</admitted>
+ </state>
+ <state cc="ye">
+  <name>Yemen</name>
+  <admitted>30 Sep. 1947</admitted>
+ </state>
+ <state cc="yu">
+  <name>Yugoslavia</name>
+  <admitted>1 Nov. 2000</admitted>
+ </state>
+ <state cc="zm">
+  <name>Zambia</name>
+  <admitted>1 Dec. 1964</admitted>
+ </state>
+ <state cc="zw">
+  <name>Zimbabwe</name>
+  <admitted>25 Aug. 1980</admitted>
+ </state> 
+</un>

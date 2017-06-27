@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+
+<methods class="javax.xml.transform.Transform">
+ <method>
+  <name>clearParameters()</name>
+  <description>Clear all parameters set with setParameter.</description>
+ </method>
+ <method>
+  <name>getErrorListener()</name>
+  <description>Get the error event handler in effect for the transformation.</description>
+ </method>
+ <method>
+  <name>getOutputProperties()</name>
+  <description>Get a copy of the output properties for the transformation.</description>
+ </method>
+ <method>
+  <name>getOutputProperty(String name)</name>
+  <description>Get an output property that is in effect for the transformation.</description>
+ </method>
+ <method>
+  <name>getParameter(String name)</name>
+  <description>Get a parameter that was explicitly set with setParameter or setParameters.</description>
+ </method>
+ <method>
+  <name>getURIResolver()</name>
+  <description>Get an object that will be used to resolve URIs used in document(), etc.</description>
+ </method>
+ <method>
+  <name>setErrorListener(ErrorListener listener)</name>
+  <description>Set the error event listener in effect for the transformation.</description>
+ </method>
+ <method>
+  <name>setOutputProperties(Properties oformat)</name>
+  <description>Set the output properties for the transformation.</description>
+ </method>
+ <method>
+  <name>setOutputProperty(String name, String value)</name>
+  <description>Set an output property that will be in effect for the transformation.</description>
+ </method>
+ <method>
+  <name>setParameter(String name, Object value)</name>
+  <description>Add a parameter for the transformation.</description>
+ </method>
+ <method>
+  <name>setURIResolver(URIResolver resolver)</name>
+  <description>Set an object that will be used to resolve URIs used in document().</description>
+ </method>
+ <method>
+  <name>transform(Source xmlSource, Result outputTarget)</name>
+  <description>Process the source tree to the output result.</description>
+ </method>
+</methods>

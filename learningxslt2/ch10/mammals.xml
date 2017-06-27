@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<mammals locale="North America">
+ <mammal junk="yyy">American Bison</mammal>
+ <mammal>American black bear</mammal>
+ <mammal>Bighorn sheep</mammal>
+ <mammal>Bobcat</mammal>
+ <mammal>Common gray fox</mammal>
+ <mammal>Cougar</mammal>
+ <mammal>Coyote</mammal>
+ <mammal>Gray wolf</mammal>
+ <mammal>Mule deer</mammal>
+ <mammal>Pronghorn</mammal>
+ <mammal>White-tailed deer</mammal>
+</mammals>

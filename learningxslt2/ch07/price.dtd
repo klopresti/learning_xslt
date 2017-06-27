@@ -1,0 +1,8 @@
+<!ELEMENT catalog (item+)>
+<!ELEMENT item (maker,description,size,price,currency)>
+<!ATTLIST item id ID #IMPLIED>
+<!ELEMENT maker (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT size (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT currency (#PCDATA)>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<poem>
+ <line>My corporate data's a mess!</line>
+ <line>It's all semi-structured, no less.</line>
+ <line>But I'll be carefree</line>
+ <line>Using XSLT</line>
+ <line>In an XML DBMS.</line>
+ <attribution>John Cowan</attribution>
+</poem>

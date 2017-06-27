@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+
+<outline>
+ <section title="US coin denominations">
+  <item>cent</item>
+  <item>nickel</item>
+  <item>dime</item>
+  <item>quarter</item>
+  <item>half dollar</item>
+  <item>dollar</item>
+ </section>
+ <section title="Persons on US coins">
+  <item>Abraham Lincoln (cent)</item>
+  <item>Thomas Jefferson (nickel)</item>
+  <item>Franklin Roosevelt (dime)</item>
+  <item>George Washington (quarter)</item>
+  <item>John Kennedy (half dollar)</item>
+  <item>Sacagawea (dollar)</item>
+ </section>
+ <section title="US currency in bills">
+  <item>$1 dollar bill</item>
+  <item>$2 dollar bill</item>
+  <item>$5 dollar bill</item>
+  <item>$10 dollar bill</item>
+  <item>$20 dollar bill</item>
+  <item>$50 dollar bill</item>
+  <item>$100 dollar bill</item>
+ </section>
+ <section title="Persons on US bills">
+  <item>George Washington ($1)</item>
+  <item>Thomas Jefferson ($2)</item>
+  <item>Abraham Lincoln ($5)</item>
+  <item>Alexander Hamilton $10</item>
+  <item>Andrew Jackson ($20)</item>
+  <item>Ulysses Grant ($50)</item>
+  <item>Benjamin Franklin ($100)</item>
+ </section>
+</outline>

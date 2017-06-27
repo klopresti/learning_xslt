@@ -1,0 +1,4 @@
+<!ELEMENT greeting (welcome+)>
+<!ELEMENT welcome (#PCDATA)>
+<!ATTLIST welcome id ID #REQUIRED
+                  xml:lang CDATA #REQUIRED>

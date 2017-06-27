@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet href="entity.css" type="text/css"?>
+<!DOCTYPE name [
+<!ENTITY first SYSTEM "name.ent">
+]>
+
+<name>
+ <last>Churchill</last>
+ <first>&first;</first>
+</name>

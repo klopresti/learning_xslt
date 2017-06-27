@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="#scand" type="text/xsl"?>
+<!DOCTYPE europe [
+ <!ATTLIST xsl:stylesheet id ID #IMPLIED>
+]>
+
+<europe>
+ <scandinavia>
+  <state>Finland</state>
+  <state>Sweden</state>
+  <state>Iceland</state>
+  <state>Norway</state>
+  <state>Denmark</state>
+ </scandinavia>
+
+<!-- embedded stylesheet -->
+
+<xsl:stylesheet id="scand" version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+
+<xsl:template match="europe">
+ <xsl:apply-templates select="scandinavia"/>
+</xsl:template>
+
+<xsl:template match="scandinavia">
+ <html>
+ <head><title>Scandanavian European States</title></head>
+ <style type="text/css">
+  h3,h4 {color: gray}
+  body {font-family: sans-serif}
+  span {color: red}
+ </style>
+ <body>
+  <h3>Alphabetical List of Scandanavian European States</h3>
+  <h4>Total Number of States:<xsl:text> </xsl:text>
+   <span><xsl:value-of select="count(state)"/></span></h4>
+  <ul>
+   <xsl:apply-templates select="state">
+    <xsl:sort/>
+   </xsl:apply-templates>
+  </ul>
+ </body>
+ </html>
+</xsl:template>
+
+<xsl:template match="state">
+ <li><xsl:apply-templates/></li>
+</xsl:template>
+
+</xsl:stylesheet>
+
+</europe>

@@ -1,0 +1,3 @@
+<!ELEMENT name (family, given)>
+<!ELEMENT family (#PCDATA)>
+<!ELEMENT given (#PCDATA)>

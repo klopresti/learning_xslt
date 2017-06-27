@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<!-- Moxie build file for Ant -->
+
+<project default="finish">
+ 
+ <target name="init">
+  <property file="ant.properties"/>
+  <delete file="${base.dir}/moxie.jar"/>
+ </target>
+
+ <target name="compile" depends="init">
+  <javac srcdir="${base.dir}"/>
+ </target>
+
+ <target name="jar" depends="compile">
+  <jar destfile="moxie.jar" basedir="${base.dir}">
+   <include name="Moxie.class"/> 
+    <manifest>
+     <attribute name="Main-Class" value="Moxie"/>
+    </manifest>
+   </jar>
+ </target>
+
+ <target name="java" depends="jar">
+  <java jar="moxie.jar" fork="true"/>
+ </target>
+
+ <target name="zip" depends="java">
+  <zip destfile="moxie.zip">
+   <fileset dir="${base.dir}">
+    <include name="ant.properties"/>
+    <include name="build.xml"/>
+    <include name="moxie.sh"/>
+    <include name="moxie.bat"/>
+    <include name="moxie.jar"/>
+    <include name="Moxie.java"/>
+    <include name="Moxie.class"/>
+   </fileset>
+  </zip>
+ </target>
+ 
+ <target name="finish" depends="zip">
+  <copy file="moxie.zip" tofile="Backup/moxie.zip"/>
+ </target>
+
+</project>

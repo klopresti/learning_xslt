@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="processing.css" type="text/css"?>
+
+<doc>
+<paragraph>You can add processing instructions to a document with the <code>processing-instruction</code> element.</paragraph>
+</doc>

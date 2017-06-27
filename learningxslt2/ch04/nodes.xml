@@ -1,0 +1,5 @@
+<?xml-stylesheet href="tree-view.xsl" type="text/xsl"?>
+
+<!-- Last invoice of day's batch -->
+
+<amount vendor="314" xml:lang="en" xmlns="urn:wyeast-net:invoice">7598.00</amount>

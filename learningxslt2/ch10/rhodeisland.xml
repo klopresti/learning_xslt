@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+
+<state name="Rhode Island">
+ <description>July 1, 2001 population estimates</description>
+ <from>U.S. Census Bureau</from>
+ <url>http://www.census.gov</url>
+ <county name="Bristol">
+  <population>51173</population>
+ </county>
+ <county name="Kent">
+  <population>169224</population>
+ </county>
+ <county name="Newport">
+  <population>85218</population>
+ </county>
+ <county name="Providence">
+  <population>627314</population>
+ </county>
+ <county name="Washington">
+  <population>125991</population>
+ </county>
+</state>

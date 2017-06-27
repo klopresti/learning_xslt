@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!DOCTYPE catalog SYSTEM "price.dtd">
+
+<catalog>
+ <item id="SC-0001">
+  <maker>Scratchmore</maker>
+  <description>Wool sweater</description>
+  <size>L</size>
+  <price>120.00</price>
+  <currency>USD</currency>
+ </item>
+</catalog>

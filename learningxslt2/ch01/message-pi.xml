@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<?xml-stylesheet href="message.xsl" type="text/xsl"?>
+
+<message priority="low">Hey, XSLT isn't so hard after all!</message>

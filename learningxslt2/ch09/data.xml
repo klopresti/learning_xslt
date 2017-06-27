@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<data locale="us">
+ <record>
+  <name>
+   <full>Internet Assigned Numbers Authority</full>
+   <brief>IANA</brief>
+  </name>
+  <address>
+   <street>4676 Admiralty Way, Suite 330</street>
+   <city>Marina del Rey</city>
+   <state>CA</state>
+   <code>90292</code>
+   <nation>USA</nation>
+  </address>
+  <tel>
+   <phone>+1 310 823 9358</phone>
+   <fax>+1 310 823 8649</fax>
+   <email>iana@iana.org</email>
+  </tel>
+ </record>
+ <record>
+  <name>
+   <full>Internet Society</full>
+   <brief>ISOC</brief>
+  </name>
+  <address>
+   <street>1775 Wiehle Ave., Suite 102</street>
+   <city>Reston</city>
+   <state>VA</state>
+   <code>20190</code>
+   <nation>USA</nation>
+  </address>
+  <tel>
+   <phone>+1 703 326 9880</phone>
+   <fax>+1 703 326 9881</fax>
+   <email>info@ison.org</email>
+  </tel>
+ </record>
+ <record>
+  <name>
+   <full>Organization for the Advancement of Structured Information Standards</full>
+   <brief>OASIS</brief>
+  </name>
+  <address>
+   <street>630 Boston Rd.</street>
+   <city>Billerica</city>
+   <state>MA</state>
+   <code>01821</code>
+   <nation>USA</nation>
+  </address>
+  <tel>
+   <phone>+1 978 667 5115</phone>
+   <fax>+1 978 667 5114</fax>
+   <email>info@oasis-open.org</email>
+  </tel>
+ </record>
+</data>

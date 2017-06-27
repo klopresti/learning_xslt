@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+
+<python version="2.3">
+       <keyword>while</keyword>
+<keyword>continue</keyword>
+  <keyword>def</keyword>
+     <keyword>elif</keyword>
+   <keyword>except</keyword>
+ <keyword>from</keyword>
+      <keyword>del</keyword>
+        <keyword>break</keyword>
+     <keyword>print</keyword>
+   <keyword>exec</keyword>
+ <keyword>raise</keyword>
+ <keyword>finally</keyword>
+      <keyword>global</keyword>
+        <keyword>if</keyword>
+        <keyword>and</keyword>
+      <keyword>is</keyword>
+      <keyword>else</keyword>
+ <keyword>import</keyword>
+<keyword>in</keyword>
+  <keyword>lambda</keyword>
+    <keyword>not</keyword>
+     <keyword>for</keyword>
+ <keyword>class</keyword>
+        <keyword>pass</keyword>
+    <keyword>return</keyword>
+      <keyword>try</keyword>
+    <keyword>yield</keyword>
+ <keyword>or</keyword>
+    <keyword>assert</keyword>
+</python>

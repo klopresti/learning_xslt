@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<methods>
+<method>clearParameters()</method>
+<method>getErrorListener()</method>
+<method>getOutputProperties()</method>
+<method>getOutputProperty(String name)</method>
+<method>getParameter(String name)</method>
+<method>getURIResolver()</method>
+<method>setErrorListener(ErrorListener listener)</method>
+<method>setOutputProperties(Properties oformat)</method>
+<method>setOutputProperty(String name, String value)</method>
+<method>setParameter(String name, Object value)</method>
+<method>setURIResolver(URIResolver resolver)</method>
+<method>transform(Source xmlSource, Result outputTarget)</method>
+</methods>

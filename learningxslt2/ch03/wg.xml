@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+
+<!--
+ names of persons acknowledged as current and past members
+ of the W3C XML Working Group at the time of the publication
+ of the first edition of the XML specification on 1998-02-10
+-->
+
+<names>
+ <name>
+  <last>Angerstein</last>
+  <first>Paula</first>
+ </name>
+ <name>
+  <last>Bosak</last>
+  <first>Jon</first>
+ </name>
+ <name>
+  <last>Bray</last>
+  <first>Tim</first>
+ </name>
+ <name>
+  <last>Clark</last>
+  <first>James</first>
+ </name>
+ <name>
+  <last>Connolly</last>
+  <first>Dan</first>
+ </name>
+ <name>
+  <last>DeRose</last>
+  <first>Steve</first>
+ </name>
+ <name>
+  <last>Hollander</last>
+  <first>Dave</first>
+ </name>
+ <name>
+  <last>Kimber</last>
+  <first>Eliot</first>
+ </name>
+ <name>
+  <last>Magliery</last>
+  <first>Tom</first>
+ </name>
+ <name>
+  <last>Maler</last>
+  <first>Eve</first>
+ </name>
+ <name>
+  <last>Maloney</last>
+  <first>Murray</first>
+ </name>
+ <name>
+  <last>Murata</last>
+  <first>Makoto</first>
+ </name>
+ <name>
+  <last>Nava</last>
+  <first>Joel</first>
+ </name>
+ <name>
+  <last>O'Connell</last>
+  <first>Conleth</first>
+ </name>
+ <name>
+  <last>Paoli</last>
+  <first>Jean</first>
+ </name>
+ <name>
+  <last>Sharpe</last>
+  <first>Peter</first>
+ </name>
+ <name>
+  <last>Sperberg-McQueen</last>
+  <first>C. M.</first>
+ </name>
+ <name>
+  <last>Tigue</last>
+  <first>John</first>
+ </name>
+</names>

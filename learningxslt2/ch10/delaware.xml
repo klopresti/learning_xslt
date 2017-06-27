@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+
+<state name="Delaware">
+ <description>July 1, 2001 population estimates</description>
+ <from>U.S. Census Bureau</from>
+ <url>http://www.census.gov</url>
+ <county name="Kent">
+  <population>129066</population>
+ </county>
+ <county name="New Castle">
+  <population>505829</population>
+ </county>
+ <county name="Sussex">
+  <population>161270</population>
+ </county>
+</state>

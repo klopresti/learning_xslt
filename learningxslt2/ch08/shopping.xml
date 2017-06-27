@@ -1,0 +1,18 @@
+<list>
+ <freezer>
+  <item>peas</item>
+  <item>green beans</item>
+  <item>pot pie</item>
+  <item>ice cream</item>
+ </freezer>
+ <bakery>
+  <item>rolls</item>
+  <item>jelly doughnuts</item>
+  <item>bread</item>
+ </bakery>
+ <produce>
+  <item>bananas</item>
+  <item>kumquats</item>
+  <item>apples</item>
+ </produce>
+</list>

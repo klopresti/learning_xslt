@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<africa>
+ <source>
+  <title>CIA Factbook</title>
+  <url>http://www.cia.gov/cia/publications/factbook/</url>
+  <populations estimate="true" year="2002"/>
+ </source>
+ <nation>
+  <name>Algeria</name>
+  <capital>Algiers</capital>
+  <population>32277942</population>
+  <cc>dz</cc>
+ </nation>
+ <nation>
+  <name>Angola</name>
+  <capital>Luanda</capital>
+  <population>10593171</population>
+  <cc>ao</cc>
+ </nation>
+ <nation>
+  <name>Benin</name>
+  <capital>Porto-Novo</capital>
+  <population>6787625</population>
+  <cc>bj</cc>
+ </nation>
+ <nation>
+  <name>Bostwana</name>
+  <capital>Gaborone</capital>
+  <population>1591232</population>
+  <cc>bw</cc>
+ </nation>
+ <nation>
+  <name>Burkina Faso</name>
+  <capital>Ouagadougou</capital>
+  <population>12603185</population>
+  <cc>bf</cc>
+ </nation>
+ <nation>
+  <name>Burundi</name>
+  <capital>Bujumbura</capital>
+  <population>6373002</population>
+  <cc>bi</cc>
+ </nation>
+ <nation>
+  <name>Cameroon</name>
+  <capital>Yaounde</capital>
+  <population>16184748</population>
+  <cc>cm</cc>
+ </nation>
+ <nation>
+  <name>Cape Verde</name>
+  <capital>Praia</capital>
+  <population>408760</population>
+  <cc>cv</cc>
+ </nation>
+ <nation>
+  <name>Central African Republic</name>
+  <capital>Bangui</capital>
+  <population>3642739</population>
+  <cc>cf</cc>
+ </nation>
+ <nation>
+  <name>Comoros</name>
+  <capital>Moroni</capital>
+  <population>614382</population>
+  <cc>km</cc>
+ </nation>
+</africa>

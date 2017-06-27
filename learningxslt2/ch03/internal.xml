@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE name [
+<!ELEMENT name (last, first)>
+<!ELEMENT last (#PCDATA)>
+<!ELEMENT first (#PCDATA)>
+]>
+
+<name>
+ <last>Churchill</last>
+ <first>Winston</first>
+</name>

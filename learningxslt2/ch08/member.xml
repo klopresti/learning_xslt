@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="year.xsl" type="text/xsl"?>
+
+<!-- European Union member states -->
+
+<member>
+ <state joined="1995">Austria</state>
+ <state joined="1950">Belgium</state>
+ <state joined="1973">Denmark</state>
+ <state joined="1995">Finland</state>
+ <state joined="1950">France</state>
+ <state joined="1950">Germany</state>
+ <state joined="1981">Greece</state>
+ <state joined="1973">Ireland</state>
+ <state joined="1950">Italy</state>
+ <state joined="1950">Luxembourg</state>
+ <state joined="1950">The Netherlands</state>
+ <state joined="1986">Portugal</state>
+ <state joined="1986">Spain</state>
+ <state joined="1995">Sweden</state>
+ <state joined="1973">United Kingdom</state>
+</member>

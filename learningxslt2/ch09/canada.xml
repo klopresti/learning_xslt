@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<provinces>
+ <name>Alberta</name>
+ <name>British Columbia</name>
+ <name>Manitoba</name>
+ <name>New Brunswick</name>
+ <name>Newfoundland and Labrador</name>
+ <name>Northwest Territories</name>
+ <name>Nova Scotia</name>
+ <name>Nunavut</name>
+ <name>Ontario</name>
+ <name>Prince Edward Island</name>
+ <name>Quebec</name>
+ <name>Saskatchewan</name>
+ <name>Yukon</name>
+</provinces>
